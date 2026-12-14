@@ -1,0 +1,29 @@
+# stella_vslam config for Insta360 equirectangular video, produced by prepare_video.py (1920x960, 30 fps).
+# Based on stella_vslam's equirectangular examples; compare with example/aist/equirectangular.yaml
+# in your stella_vslam checkout if a key is rejected by your version.
+
+Camera:
+  name: "Insta360 equirectangular"
+  setup: "monocular"
+  model: "equirectangular"
+  fps: 30.0
+  cols: 1920
+  rows: 960
+  color_order: "RGB"
+
+Preprocessing:
+  min_size: 800
+  # Mask the bottom of the sphere, where the stick and your hand are.
+  # Each rectangle is [x_min, x_max, y_min, y_max] as fractions of the image.
+  mask_rectangles:
+    - [0.0, 1.0, 0.85, 1.0]
+
+Feature:
+  name: "default ORB feature extraction setting"
+  scale_factor: 1.2
+  num_levels: 8
+  ini_fast_threshold: 20
+  min_fast_threshold: 7
+
+Mapping:
+  baseline_dist_thr_ratio: 0.02

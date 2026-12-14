@@ -1,0 +1,17 @@
+# footage and generated outputs
+data/routes/
+*.insv
+*.insp
+*.mp4
+*.msg
+frames/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# os / editors
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,6 @@
+# Phase 0 dependencies (all MIT / Apache-2.0 / BSD)
+telemetry-parser      # MIT or Apache-2.0: Insta360 gyro, accel, GPS
+numpy                 # BSD-3
+opencv-python         # Apache-2.0
+py360convert          # MIT: equirectangular <-> cubemap (used from Phase 1)
+pyyaml                # MIT
